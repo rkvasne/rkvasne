@@ -1,23 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 388 236" width="388" height="236" role="img" aria-label="Barato360 — Guias e recomendações">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" width="400" height="240" role="img" aria-label="Barato360 — Guias e recomendações">
   <defs>
     <style>
       .font { font-family: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; }
     </style>
   </defs>
 
-  <rect x="4" y="4" width="380" height="228" rx="18" fill="#1c2128" stroke="#373e47" stroke-width="1.5"/>
+  <rect x="1" y="1" width="388" height="238" rx="18" fill="#1c2128" stroke="#373e47" stroke-width="1.5"/>
 
-  <rect x="24" y="24" width="76" height="24" rx="12" fill="#39FF14" fill-opacity="0.14" stroke="#39FF14" stroke-opacity="0.45" stroke-width="1"/>
-  <circle cx="38" cy="36" r="3.5" fill="#39FF14"/>
-  <text x="48" y="40" class="font" font-size="11" font-weight="700" fill="#39FF14" letter-spacing="0.6">EM USO</text>
-  <text x="360" y="40" text-anchor="end" class="font" font-size="12.5" font-weight="600" fill="#adbac7">barato360.com ↗</text>
+  <rect x="25" y="25" width="76" height="24" rx="12" fill="#39FF14" fill-opacity="0.14" stroke="#39FF14" stroke-opacity="0.45" stroke-width="1"/>
+  <circle cx="39" cy="37" r="3.5" fill="#39FF14"/>
+  <text x="49" y="41" class="font" font-size="11" font-weight="700" fill="#39FF14" letter-spacing="0.6">EM USO</text>
+  <text x="365" y="41" text-anchor="end" class="font" font-size="12.5" font-weight="600" fill="#adbac7">barato360.com ↗</text>
 
-  <text x="24" y="84" class="font" font-size="23" font-weight="800" fill="#ffffff" letter-spacing="-0.4">Barato360</text>
-  <text x="24" y="112" class="font" font-size="15.5" font-weight="600" fill="#e6edf3">Guias e recomendações</text>
-  <text x="24" y="140" class="font" font-size="14.5" font-weight="400" fill="#adbac7">Plataforma para publicar guias,</text>
-  <text x="24" y="160" class="font" font-size="14.5" font-weight="400" fill="#adbac7">rankings e comparativos de produtos.</text>
+  <text x="25" y="86" class="font" font-size="23" font-weight="800" fill="#ffffff" letter-spacing="-0.4">Barato360</text>
+  <text x="25" y="114" class="font" font-size="15.5" font-weight="600" fill="#e6edf3">Guias e recomendações</text>
+  <text x="25" y="142" class="font" font-size="14.5" font-weight="400" fill="#adbac7">Plataforma para publicar guias,</text>
+  <text x="25" y="162" class="font" font-size="14.5" font-weight="400" fill="#adbac7">rankings e comparativos de produtos.</text>
 
-  <g transform="translate(24, 184)">
+  <g transform="translate(25, 190)">
     <rect x="0" y="0" width="66" height="22" rx="11" fill="#2d333b" stroke="#444c56"/>
     <text x="33" y="15" text-anchor="middle" class="font" font-size="11" font-weight="600" fill="#e6edf3">Next.js</text>
 

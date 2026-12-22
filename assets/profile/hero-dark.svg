@@ -15,8 +15,8 @@
     </style>
   </defs>
 
-  <rect x="2" y="2" width="1196" height="326" rx="22" fill="#1c2128" stroke="url(#borderGrad)" stroke-width="1.5"/>
-  <rect x="2" y="2" width="1196" height="326" rx="22" fill="url(#neonGlow)"/>
+  <rect x="1" y="1" width="1198" height="328" rx="20" fill="#1c2128" stroke="url(#borderGrad)" stroke-width="1.5"/>
+  <rect x="1" y="1" width="1198" height="328" rx="20" fill="url(#neonGlow)"/>
 
   <g stroke="#ffffff" stroke-opacity="0.05" stroke-width="1">
     <line x1="820" y1="2" x2="820" y2="328"/>
