@@ -12,12 +12,12 @@
   <text x="52" y="42" class="font" font-size="11" font-weight="700" fill="#39FF14" letter-spacing="0.6">EM USO</text>
   <text x="556" y="42" text-anchor="end" class="font" font-size="13" font-weight="600" fill="#adbac7">uas-oficina.vercel.app ↗</text>
 
-  <text x="28" y="88" class="font" font-size="24" font-weight="800" fill="#ffffff" letter-spacing="-0.4">Oficina-UAS</text>
-  <text x="28" y="116" class="font" font-size="14" font-weight="500" fill="#e6edf3">Gestão de Assistência Técnica</text>
-  <text x="28" y="142" class="font" font-size="13" font-weight="400" fill="#adbac7">Ordens de serviço, histórico de manutenção e visão centralizada</text>
-  <text x="28" y="160" class="font" font-size="13" font-weight="400" fill="#adbac7">de clientes e equipamentos.</text>
+  <text x="28" y="88" class="font" font-size="25" font-weight="800" fill="#ffffff" letter-spacing="-0.4">Oficina-UAS</text>
+  <text x="28" y="116" class="font" font-size="16.5" font-weight="600" fill="#e6edf3">Gestão de Assistência Técnica</text>
+  <text x="28" y="144" class="font" font-size="15.5" font-weight="400" fill="#adbac7">Ordens de serviço, histórico de manutenção e visão</text>
+  <text x="28" y="165" class="font" font-size="15.5" font-weight="400" fill="#adbac7">centralizada de clientes e equipamentos.</text>
 
-  <g transform="translate(28, 178)">
+  <g transform="translate(28, 184)">
     <rect x="0" y="0" width="60" height="22" rx="11" fill="#2d333b" stroke="#444c56"/>
     <text x="30" y="15" text-anchor="middle" class="font" font-size="11" font-weight="600" fill="#e6edf3">React</text>
 

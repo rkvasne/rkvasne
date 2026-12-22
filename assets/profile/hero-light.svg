@@ -37,12 +37,12 @@
     Sites, sistemas e aplicativos <tspan fill="#15803d">sob medida</tspan>.
   </text>
 
-  <text x="52" y="224" class="font" font-size="16" font-weight="400" fill="#4b5563">
-    Software para empresas que precisam vender melhor, organizar a operação ou lançar novas soluções.
+  <text x="52" y="226" class="font" font-size="19.5" font-weight="400" fill="#4b5563">
+    Software para empresas que precisam vender melhor, organizar a operação ou lançar soluções.
   </text>
 
-  <rect x="52" y="256" width="418" height="36" rx="18" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
-  <text x="72" y="279" class="font" font-size="13.5" font-weight="500" fill="#1f2937">Bacharel em Sistemas  ·  Especialista em Banco de Dados</text>
+  <rect x="52" y="256" width="474" height="38" rx="19" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+  <text x="72" y="280" class="font" font-size="15.5" font-weight="500" fill="#1f2937">Bacharel em Sistemas  ·  Especialista em Banco de Dados</text>
 
   <rect x="976" y="252" width="172" height="44" rx="22" fill="#39FF14" stroke="#16a34a" stroke-opacity="0.4" stroke-width="1"/>
   <text x="1062" y="279" text-anchor="middle" class="font" font-size="15" font-weight="800" fill="#000000">kvasne.com ↗</text>

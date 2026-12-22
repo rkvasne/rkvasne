@@ -12,12 +12,12 @@
   <text x="48" y="40" class="font" font-size="11" font-weight="700" fill="#14532d" letter-spacing="0.6">EM USO</text>
   <text x="360" y="40" text-anchor="end" class="font" font-size="12.5" font-weight="600" fill="#4b5563">barato360.com ↗</text>
 
-  <text x="24" y="84" class="font" font-size="22" font-weight="800" fill="#111827" letter-spacing="-0.4">Barato360</text>
-  <text x="24" y="110" class="font" font-size="13.5" font-weight="600" fill="#1f2937">Guias e recomendações</text>
-  <text x="24" y="136" class="font" font-size="12.5" font-weight="400" fill="#4b5563">Plataforma para publicar guias,</text>
-  <text x="24" y="154" class="font" font-size="12.5" font-weight="400" fill="#4b5563">rankings e comparativos de produtos.</text>
+  <text x="24" y="84" class="font" font-size="23" font-weight="800" fill="#111827" letter-spacing="-0.4">Barato360</text>
+  <text x="24" y="112" class="font" font-size="15.5" font-weight="600" fill="#1f2937">Guias e recomendações</text>
+  <text x="24" y="140" class="font" font-size="14.5" font-weight="400" fill="#4b5563">Plataforma para publicar guias,</text>
+  <text x="24" y="160" class="font" font-size="14.5" font-weight="400" fill="#4b5563">rankings e comparativos de produtos.</text>
 
-  <g transform="translate(24, 176)">
+  <g transform="translate(24, 184)">
     <rect x="0" y="0" width="66" height="22" rx="11" fill="#ffffff" stroke="#d0d7de"/>
     <text x="33" y="15" text-anchor="middle" class="font" font-size="11" font-weight="600" fill="#111827">Next.js</text>
 

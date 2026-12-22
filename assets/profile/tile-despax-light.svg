@@ -12,12 +12,12 @@
   <text x="52" y="42" class="font" font-size="11" font-weight="700" fill="#14532d" letter-spacing="0.6">EM USO</text>
   <text x="556" y="42" text-anchor="end" class="font" font-size="13" font-weight="600" fill="#4b5563">despax.app ↗</text>
 
-  <text x="28" y="88" class="font" font-size="24" font-weight="800" fill="#111827" letter-spacing="-0.4">Despax</text>
-  <text x="28" y="116" class="font" font-size="14" font-weight="600" fill="#1f2937">Gestão de Despachantes · Módulo IMOB</text>
-  <text x="28" y="142" class="font" font-size="13" font-weight="400" fill="#4b5563">Cadastro de clientes, processos ligados ao imóvel e documentos</text>
-  <text x="28" y="160" class="font" font-size="13" font-weight="400" fill="#4b5563">centralizados na operação.</text>
+  <text x="28" y="88" class="font" font-size="25" font-weight="800" fill="#111827" letter-spacing="-0.4">Despax</text>
+  <text x="28" y="116" class="font" font-size="16.5" font-weight="600" fill="#1f2937">Gestão de Despachantes · Módulo IMOB</text>
+  <text x="28" y="144" class="font" font-size="15.5" font-weight="400" fill="#4b5563">Cadastro de clientes, processos ligados ao imóvel</text>
+  <text x="28" y="165" class="font" font-size="15.5" font-weight="400" fill="#4b5563">e documentos centralizados na operação.</text>
 
-  <g transform="translate(28, 178)">
+  <g transform="translate(28, 184)">
     <rect x="0" y="0" width="60" height="22" rx="11" fill="#ffffff" stroke="#d0d7de"/>
     <text x="30" y="15" text-anchor="middle" class="font" font-size="11" font-weight="600" fill="#111827">React</text>
 
