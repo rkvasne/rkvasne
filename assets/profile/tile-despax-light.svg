@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 588 220" width="588" height="220" role="img" aria-label="Despax — Gestão de Despachantes">
+  <defs>
+    <style>
+      .font { font-family: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; }
+    </style>
+  </defs>
+
+  <rect x="4" y="4" width="580" height="212" rx="18" fill="#ffffff" stroke="#e4e4e7" stroke-width="1.5"/>
+
+  <!-- Top Badge & Link -->
+  <rect x="28" y="26" width="76" height="24" rx="12" fill="#ecfccb" stroke="#22c55e" stroke-opacity="0.45" stroke-width="1"/>
+  <circle cx="42" cy="38" r="3.5" fill="#16a34a"/>
+  <text x="52" y="42" class="font" font-size="11" font-weight="700" fill="#14532d" letter-spacing="0.6">EM USO</text>
+  <text x="556" y="42" text-anchor="end" class="font" font-size="13" font-weight="600" fill="#525252">despax.app ↗</text>
+
+  <!-- Title & Description -->
+  <text x="28" y="88" class="font" font-size="24" font-weight="800" fill="#000000" letter-spacing="-0.4">Despax</text>
+  <text x="28" y="116" class="font" font-size="14" font-weight="600" fill="#27272a">Gestão de Despachantes · Módulo IMOB</text>
+  <text x="28" y="142" class="font" font-size="13" font-weight="400" fill="#525252">Cadastro de clientes, processos ligados ao imóvel e documentos</text>
+  <text x="28" y="160" class="font" font-size="13" font-weight="400" fill="#525252">centralizados na operação.</text>
+
+  <!-- Tech Pills -->
+  <g transform="translate(28, 178)">
+    <rect x="0" y="0" width="60" height="22" rx="11" fill="#f4f4f5" stroke="#e4e4e7"/>
+    <text x="30" y="15" text-anchor="middle" class="font" font-size="11" font-weight="600" fill="#18181b">React</text>
+
+    <rect x="68" y="0" width="82" height="22" rx="11" fill="#f4f4f5" stroke="#e4e4e7"/>
+    <text x="109" y="15" text-anchor="middle" class="font" font-size="11" font-weight="600" fill="#18181b">TypeScript</text>
+
+    <rect x="158" y="0" width="68" height="22" rx="11" fill="#f4f4f5" stroke="#e4e4e7"/>
+    <text x="192" y="15" text-anchor="middle" class="font" font-size="11" font-weight="600" fill="#18181b">Node.js</text>
+
+    <rect x="234" y="0" width="86" height="22" rx="11" fill="#f4f4f5" stroke="#e4e4e7"/>
+    <text x="277" y="15" text-anchor="middle" class="font" font-size="11" font-weight="600" fill="#18181b">PostgreSQL</text>
+  </g>
+</svg>

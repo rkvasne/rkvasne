@@ -1,6 +1,9 @@
 <p align="center">
   <a href="https://www.kvasne.com">
-    <img src="assets/profile/hero.svg" width="100%" alt="Raphael Kvasne — Sites, sistemas e aplicativos sob medida">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/profile/hero-dark.svg">
+      <img src="assets/profile/hero-light.svg" width="100%" alt="Raphael Kvasne — Sites, sistemas e aplicativos sob medida">
+    </picture>
   </a>
 </p>
 
@@ -14,12 +17,15 @@
 </p>
 
 <p align="center">
-  <a href="https://www.despax.app/"><img src="assets/profile/tile-despax.svg" width="50%" alt="Despax — Gestão de Despachantes"></a><a href="https://uas-oficina.vercel.app/"><img src="assets/profile/tile-oficina.svg" width="50%" alt="Oficina-UAS — Gestão de Assistência Técnica"></a><br>
-  <a href="https://www.barato360.com/"><img src="assets/profile/tile-barato360.svg" width="33.33%" alt="Barato360 — Guias e recomendações de produtos"></a><a href="https://www.kvasne.com/"><img src="assets/profile/tile-servicos.svg" width="33.33%" alt="Linhas de Trabalho — Soluções sob medida"></a><a href="https://github.com/rkvasne?tab=repositories"><img src="assets/profile/tile-stack.svg" width="33.33%" alt="Tech Stack — React, Next.js, TypeScript, Node.js, PostgreSQL, Supabase"></a>
+  <a href="https://www.despax.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/tile-despax-dark.svg"><img src="assets/profile/tile-despax-light.svg" width="50%" alt="Despax — Gestão de Despachantes"></picture></a><a href="https://uas-oficina.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/tile-oficina-dark.svg"><img src="assets/profile/tile-oficina-light.svg" width="50%" alt="Oficina-UAS — Gestão de Assistência Técnica"></picture></a><br>
+  <a href="https://www.barato360.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/tile-barato360-dark.svg"><img src="assets/profile/tile-barato360-light.svg" width="33.33%" alt="Barato360 — Guias e recomendações de produtos"></picture></a><a href="https://www.kvasne.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/tile-servicos-dark.svg"><img src="assets/profile/tile-servicos-light.svg" width="33.33%" alt="Linhas de Trabalho — Soluções sob medida"></picture></a><a href="https://github.com/rkvasne?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/tile-stack-dark.svg"><img src="assets/profile/tile-stack-light.svg" width="33.33%" alt="Tech Stack — React, Next.js, TypeScript, Node.js, PostgreSQL, Supabase"></picture></a>
 </p>
 
 <p align="center">
   <a href="https://www.kvasne.com/requisitos">
-    <img src="assets/profile/cta-proposta.svg" width="100%" alt="Solicitar proposta em kvasne.com/requisitos">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/profile/cta-proposta-dark.svg">
+      <img src="assets/profile/cta-proposta-light.svg" width="100%" alt="Solicitar proposta em kvasne.com/requisitos">
+    </picture>
   </a>
 </p>
