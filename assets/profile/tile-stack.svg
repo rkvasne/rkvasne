@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 388 220" width="388" height="220" role="img" aria-label="Tech Stack — React, Next.js, TypeScript, Node.js, PostgreSQL, Supabase">
+  <defs>
+    <style>
+      .font { font-family: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; }
+    </style>
+  </defs>
+
+  <rect x="4" y="4" width="380" height="212" rx="18" fill="#0a0a0a" stroke="#262626" stroke-width="1.5"/>
+
+  <rect x="24" y="24" width="102" height="24" rx="12" fill="#18181b" stroke="#262626"/>
+  <text x="75" y="40" text-anchor="middle" class="font" font-size="11" font-weight="700" fill="#39FF14" letter-spacing="0.6">TECH STACK</text>
+  <text x="360" y="40" text-anchor="end" class="font" font-size="12.5" font-weight="600" fill="#a1a1aa">Repositórios ↗</text>
+
+  <text x="24" y="84" class="font" font-size="22" font-weight="800" fill="#ffffff" letter-spacing="-0.4">Base Técnica</text>
+  <text x="24" y="108" class="font" font-size="12.5" font-weight="400" fill="#a1a1aa">Tecnologias principais no dia a dia:</text>
+
+  <!-- Row 1 -->
+  <g transform="translate(24, 126)">
+    <rect x="0" y="0" width="104" height="30" rx="15" fill="#18181b" stroke="#262626"/>
+    <text x="52" y="19.5" text-anchor="middle" class="font" font-size="12.5" font-weight="600" fill="#ffffff">TypeScript</text>
+
+    <rect x="114" y="0" width="76" height="30" rx="15" fill="#18181b" stroke="#262626"/>
+    <text x="152" y="19.5" text-anchor="middle" class="font" font-size="12.5" font-weight="600" fill="#ffffff">React</text>
+
+    <rect x="200" y="0" width="84" height="30" rx="15" fill="#18181b" stroke="#262626"/>
+    <text x="242" y="19.5" text-anchor="middle" class="font" font-size="12.5" font-weight="600" fill="#ffffff">Next.js</text>
+  </g>
+
+  <!-- Row 2 -->
+  <g transform="translate(24, 166)">
+    <rect x="0" y="0" width="86" height="30" rx="15" fill="#18181b" stroke="#262626"/>
+    <text x="43" y="19.5" text-anchor="middle" class="font" font-size="12.5" font-weight="600" fill="#ffffff">Node.js</text>
+
+    <rect x="96" y="0" width="108" height="30" rx="15" fill="#18181b" stroke="#262626"/>
+    <text x="150" y="19.5" text-anchor="middle" class="font" font-size="12.5" font-weight="600" fill="#ffffff">PostgreSQL</text>
+
+    <rect x="214" y="0" width="96" height="30" rx="15" fill="#18181b" stroke="#262626"/>
+    <text x="262" y="19.5" text-anchor="middle" class="font" font-size="12.5" font-weight="600" fill="#ffffff">Supabase</text>
+  </g>
+</svg>
