@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 388 220" width="388" height="220" role="img" aria-label="Tech Stack — React, Next.js, TypeScript, Node.js, PostgreSQL, Supabase">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 388 236" width="388" height="236" role="img" aria-label="Tech Stack — React, Next.js, TypeScript, Node.js, PostgreSQL, Supabase">
   <defs>
     <style>
       .font { font-family: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; }
     </style>
   </defs>
 
-  <rect x="4" y="4" width="380" height="212" rx="18" fill="#f3f4f6" stroke="#d0d7de" stroke-width="1.5"/>
+  <rect x="4" y="4" width="380" height="228" rx="18" fill="#f3f4f6" stroke="#d0d7de" stroke-width="1.5"/>
 
   <rect x="24" y="24" width="102" height="24" rx="12" fill="#ffffff" stroke="#d0d7de"/>
   <text x="75" y="40" text-anchor="middle" class="font" font-size="11" font-weight="700" fill="#15803d" letter-spacing="0.6">TECH STACK</text>

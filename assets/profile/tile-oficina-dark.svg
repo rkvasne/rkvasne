@@ -1,33 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 588 220" width="588" height="220" role="img" aria-label="Oficina-UAS — Gestão de Assistência Técnica">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 588 228" width="588" height="228" role="img" aria-label="Oficina-UAS — Gestão de Assistência Técnica">
   <defs>
     <style>
       .font { font-family: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; }
     </style>
   </defs>
 
-  <rect x="4" y="4" width="580" height="212" rx="18" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+  <rect x="4" y="4" width="580" height="220" rx="18" fill="#1c2128" stroke="#373e47" stroke-width="1.5"/>
 
   <rect x="28" y="26" width="76" height="24" rx="12" fill="#39FF14" fill-opacity="0.14" stroke="#39FF14" stroke-opacity="0.45" stroke-width="1"/>
   <circle cx="42" cy="38" r="3.5" fill="#39FF14"/>
   <text x="52" y="42" class="font" font-size="11" font-weight="700" fill="#39FF14" letter-spacing="0.6">EM USO</text>
-  <text x="556" y="42" text-anchor="end" class="font" font-size="13" font-weight="600" fill="#b1bac4">uas-oficina.vercel.app ↗</text>
+  <text x="556" y="42" text-anchor="end" class="font" font-size="13" font-weight="600" fill="#adbac7">uas-oficina.vercel.app ↗</text>
 
   <text x="28" y="88" class="font" font-size="24" font-weight="800" fill="#ffffff" letter-spacing="-0.4">Oficina-UAS</text>
   <text x="28" y="116" class="font" font-size="14" font-weight="500" fill="#e6edf3">Gestão de Assistência Técnica</text>
-  <text x="28" y="142" class="font" font-size="13" font-weight="400" fill="#b1bac4">Ordens de serviço, histórico de manutenção e visão centralizada</text>
-  <text x="28" y="160" class="font" font-size="13" font-weight="400" fill="#b1bac4">de clientes e equipamentos.</text>
+  <text x="28" y="142" class="font" font-size="13" font-weight="400" fill="#adbac7">Ordens de serviço, histórico de manutenção e visão centralizada</text>
+  <text x="28" y="160" class="font" font-size="13" font-weight="400" fill="#adbac7">de clientes e equipamentos.</text>
 
   <g transform="translate(28, 178)">
-    <rect x="0" y="0" width="60" height="22" rx="11" fill="#21262d" stroke="#363d47"/>
+    <rect x="0" y="0" width="60" height="22" rx="11" fill="#2d333b" stroke="#444c56"/>
     <text x="30" y="15" text-anchor="middle" class="font" font-size="11" font-weight="600" fill="#e6edf3">React</text>
 
-    <rect x="68" y="0" width="82" height="22" rx="11" fill="#21262d" stroke="#363d47"/>
+    <rect x="68" y="0" width="82" height="22" rx="11" fill="#2d333b" stroke="#444c56"/>
     <text x="109" y="15" text-anchor="middle" class="font" font-size="11" font-weight="600" fill="#e6edf3">TypeScript</text>
 
-    <rect x="158" y="0" width="68" height="22" rx="11" fill="#21262d" stroke="#363d47"/>
+    <rect x="158" y="0" width="68" height="22" rx="11" fill="#2d333b" stroke="#444c56"/>
     <text x="192" y="15" text-anchor="middle" class="font" font-size="11" font-weight="600" fill="#e6edf3">Node.js</text>
 
-    <rect x="234" y="0" width="86" height="22" rx="11" fill="#21262d" stroke="#363d47"/>
+    <rect x="234" y="0" width="86" height="22" rx="11" fill="#2d333b" stroke="#444c56"/>
     <text x="277" y="15" text-anchor="middle" class="font" font-size="11" font-weight="600" fill="#e6edf3">PostgreSQL</text>
   </g>
 </svg>
